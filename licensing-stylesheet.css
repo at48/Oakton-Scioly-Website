@@ -1,0 +1,21 @@
+details summary {
+    margin-left: 8px;
+    cursor: pointer;
+    text-decoration: underline;
+}
+details summary:hover {
+    color: #0000ff;
+}
+details pre {
+    padding-left: 2rem;
+    border-left: 2px solid #ccc;
+}
+* {
+    font-family: "Arial", sans-serif;
+}
+pre {
+    font-family: "Courier New", monospace;
+}
+a:hover {
+    color: #000;
+}
